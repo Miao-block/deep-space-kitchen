@@ -20,9 +20,9 @@
     <DefineConstants Condition="'$(CookingFreshness)' == 'true'">$(DefineConstants);COOKING_FRESHNESS</DefineConstants>
   </PropertyGroup>
   <ItemGroup>
-    <Compile Condition="'$(CookingDiner)' == 'true'" Include="..\锅模型\食客试验\LineWorker.cs" Link="Dining\LineWorker.cs" />
-    <Compile Include="..\保鲜实验\Core\Freshness.cs" Link="Preservation\Freshness.cs" />
-    <Compile Include="..\锅模型\Core\*.cs" Link="Core\%(Filename)%(Extension)" />
+    <Compile Condition="'$(CookingDiner)' == 'true'" Include="..\Cooking.Dining\LineWorker.cs" Link="Dining\LineWorker.cs" />
+    <Compile Include="..\Cooking.Preservation\Freshness.cs" Link="Preservation\Freshness.cs" />
+    <Compile Include="..\Cooking.Core\*.cs" Link="Core\%(Filename)%(Extension)" />
     <Reference Include="Assembly-CSharp;0Harmony;Newtonsoft.Json;UnityEngine;UnityEngine.CoreModule;UnityEngine.AudioModule;UnityEngine.InputLegacyModule;UnityEngine.IMGUIModule;UnityEngine.UI;UnityEngine.UIModule;UnityEngine.TextRenderingModule;Unity.TextMeshPro;Febucci.TextAnimator.Runtime">
       <HintPath>$(GameManaged)\%(Identity).dll</HintPath>
       <Private>false</Private>
