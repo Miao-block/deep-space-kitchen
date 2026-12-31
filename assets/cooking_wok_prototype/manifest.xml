@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Manifest>
+  <ID>cooking_wok_prototype</ID>
+  <Name>深空厨房 · 后厨翻修</Name>
+  <ModVersion>0.4.49</ModVersion>
+  <Description>独立测试档。从柜台向右转，打开维修站名片查看五位号码。附食客、商人和本地磁带接口。</Description>
+  <GameVersions><Version>1.0.1.5</Version><Version>1.0.1.6</Version><Version>1.0.2.2</Version></GameVersions>
+  <Prerequisites />
+  <Assemblies><Assembly>CookingPrototype.dll</Assembly></Assemblies>
+  <Capabilities />
+</Manifest>
